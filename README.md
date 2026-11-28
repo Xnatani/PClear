@@ -48,10 +48,8 @@ Coloque estes arquivos **na mesma pasta do `compilar.bat`**, com exatamente este
 | Arquivo | Para que serve | Observação |
 |---|---|---|
 | `qr.png` | QR code do botão **Chamar Suporte** | Veja o passo a passo abaixo |
-| `logo.png` | Imagem exibida no rodapé da tela principal | Quadrada, PNG, de preferência com fundo transparente |
-| `icone.ico` | Ícone do `.exe`, da janela e da barra de tarefas | Precisa ser `.ico` (com vários tamanhos: 16, 32, 48 e 256 px) |
 
-Todos são opcionais. Se algum não existir, o `compilar.bat` avisa e o programa funciona normalmente sem ele (no caso do QR, a janela de suporte mostra uma mensagem pedindo para adicioná-lo).
+Se não existir, o `compilar.bat` avisa e o programa funciona normalmente sem ele (no caso do QR, a janela de suporte mostra uma mensagem pedindo para adicioná-lo).
 
 ### 📱 Como colocar o QR code do seu suporte
 
@@ -70,7 +68,6 @@ Você precisa de um QR code que leve até o seu contato de suporte. O mais comum
 >
 > O QR não precisa ser do WhatsApp: pode apontar para um e-mail, formulário, site de chamados ou qualquer outro canal. Basta gerar o QR do endereço desejado.
 
-> ⚠️ **Privacidade:** se o repositório for público, o `qr.png` (e o número dentro dele) ficará visível para todos. Se não quiser isso, não envie o `qr.png` ao GitHub (adicione-o a um arquivo `.gitignore`) ou deixe o repositório privado.
 
 ### ✏️ Alterar os créditos e textos
 
