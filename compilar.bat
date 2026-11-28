@@ -12,8 +12,8 @@ if exist logo.png (set RES=%RES% /resource:logo.png,logo.png) else (echo [aviso]
 set ICO=
 if exist icone.ico (set ICO=/win32icon:icone.ico) else (echo [aviso] icone.ico nao encontrado - o exe usara o icone padrao.)
 
-"%CSC%" /nologo /codepage:65001 /platform:anycpu /target:winexe /out:LimpaImpressoras.exe /win32manifest:admin.manifest %ICO% /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.ServiceProcess.dll /r:System.Management.dll %RES% LimpaImpressoras.cs
+"%CSC%" /nologo /codepage:65001 /platform:anycpu /target:winexe /out:PClear.exe /win32manifest:admin.manifest %ICO% /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.ServiceProcess.dll /r:System.Management.dll %RES% PClear.cs
 
 echo.
-if exist LimpaImpressoras.exe (echo LimpaImpressoras.exe criado com sucesso!) else (echo Falha na compilacao. Copie a mensagem de erro acima.)
+if exist PClear.exe (echo PClear.exe criado com sucesso!) else (echo Falha na compilacao. Copie a mensagem de erro acima.)
 pause
